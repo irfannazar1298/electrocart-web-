@@ -4,6 +4,7 @@ import Col from 'react-bootstrap/Col'
 import Form from 'react-bootstrap/Form'
 import { faTruckFast } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { Link } from 'react-router-dom'
 
 
 function Footer() {
@@ -25,9 +26,9 @@ function Footer() {
 
           <Col xs={6} md={2}>
             <h2>Links</h2>
-            <p><a className="text-white" href="/">Home</a></p>
-            <p><a className="text-white" href="/wishlist">Wishlist</a></p>
-            <p><a className="text-white" href="/cart">Cart</a></p>
+            <p><Link className="text-white" to="/">Home</Link></p>
+            <p><Link className="text-white" to="/wishlist">Wishlist</Link></p>
+            <p><Link className="text-white" to="/cart">Cart</Link></p>
           </Col>
 
           <Col xs={6} md={2}>

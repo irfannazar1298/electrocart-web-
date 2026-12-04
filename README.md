@@ -1,5 +1,16 @@
 # React + Vite
 
+## GitHub Pages deployment
+
+The site is built and deployed to GitHub Pages by `.github/workflows/deploy.yml`
+whenever changes are pushed to `main`. In the repository settings, set
+**Pages → Build and deployment → Source** to **GitHub Actions**. The Vite base
+path is configured for the `electrocart-web-` repository, and hash-based
+routing keeps app pages available when opened or refreshed directly.
+
+To build locally, run `npm ci` followed by `npm run build`; the deployable site
+is generated in `dist`.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
